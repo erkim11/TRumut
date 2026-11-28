@@ -2,7 +2,7 @@
 
 TRumut is an alignment-free tandem repeat caller for long reads.
 
-- Please refer to our preprint for why we built TRumut, how it works, and what it finds.
+- Please refer to our [preprint](https://doi.org/10.64898/2026.11.23.762899) for why we built TRumut, how it works, and what it finds.
 - Source code is available on [GitHub](https://github.com/erkim11/trumut).
 
 ## Workflow
@@ -27,3 +27,7 @@ Usage and output details for these three are under [Advanced info](advanced/prep
 - `trumut build-pon`: builds a panel of normals for `trumut use-pon` from your own samples  
   &emsp;→ ready-made version of the panel available under [Pre-built files](pre-built-files.md)
 - `trumut mutual`: compares two or more samples symmetrically, reporting alleles present in one sample but absent from another. The manuscript uses it to profile HiFi error rates
+
+## Citation
+
+Kim, E. R., & Li, H. (2026). Pangenome-conserved k-mers enable accurate de novo and somatic tandem repeat mutation calling from long reads. bioRxiv. [https://doi.org/10.64898/2026.11.23.762899](https://doi.org/10.64898/2026.11.23.762899)
